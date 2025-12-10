@@ -1,0 +1,16 @@
+import{u as l,j as t,L as d}from"./app-C8NZe3sC.js";import{c as a}from"./index-CaXYokmd.js";import{c as r}from"./createLucideIcon-hErx0dvP.js";import{S as h,H as u}from"./layout-BCnv_5yX.js";import{A as x}from"./app-layout-BZwvL3XO.js";/* empty css            */import"./button-BIeJdtEG.js";import"./index-DokL-nIG.js";import"./separator-ct8pJ3bE.js";import"./index-DhPiT6Lr.js";import"./index-C8CqeAOw.js";import"./dropdown-menu-ykoqW1N0.js";import"./index-LoTHon9v.js";import"./index-B-CGASri.js";import"./index-CAEeKTnP.js";import"./floating-ui.react-dom-DzYv_u4G.js";import"./index-BS0s6NJq.js";import"./chevron-right-DTBu_XfU.js";import"./book-open-DRRGZhjg.js";import"./select-Dn4fETa9.js";import"./index-BdQq_4o_.js";import"./check-2Ae9bI7H.js";import"./swal-DWtVy9ne.js";import"./sweetalert2.all-9ofxDJzE.js";import"./index-DfHW_LuZ.js";import"./avatar-Cx6EqWXb.js";import"./has-permissions-m6zw1mWu.js";import"./app-logo-icon-Dshm6wPq.js";import"./x-CH_mcjpP.js";import"./download-CcZzmUTr.js";/**
+ * @license lucide-react v0.475.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const y=[["rect",{width:"20",height:"14",x:"2",y:"3",rx:"2",key:"48i651"}],["line",{x1:"8",x2:"16",y1:"21",y2:"21",key:"1svkeh"}],["line",{x1:"12",x2:"12",y1:"17",y2:"21",key:"vw1qmm"}]],k=r("Monitor",y);/**
+ * @license lucide-react v0.475.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const g=[["path",{d:"M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z",key:"a7tn18"}]],b=r("Moon",g);/**
+ * @license lucide-react v0.475.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const j=[["circle",{cx:"12",cy:"12",r:"4",key:"4exip2"}],["path",{d:"M12 2v2",key:"tus03m"}],["path",{d:"M12 20v2",key:"1lh1kg"}],["path",{d:"m4.93 4.93 1.41 1.41",key:"149t6j"}],["path",{d:"m17.66 17.66 1.41 1.41",key:"ptbguv"}],["path",{d:"M2 12h2",key:"1t8f8n"}],["path",{d:"M20 12h2",key:"1q8mjw"}],["path",{d:"m6.34 17.66-1.41 1.41",key:"1m8zz5"}],["path",{d:"m19.07 4.93-1.41 1.41",key:"1shlcs"}]],f=r("Sun",j);function v({className:o="",...i}){const{appearance:n,updateAppearance:p}=l(),s=[{value:"light",icon:f,label:"Light"},{value:"dark",icon:b,label:"Dark"},{value:"system",icon:k,label:"System"}];return t.jsx("div",{className:a("inline-flex gap-1 rounded-lg bg-neutral-100 p-1 dark:bg-neutral-800",o),...i,children:s.map(({value:e,icon:c,label:m})=>t.jsxs("button",{onClick:()=>p(e),className:a("flex items-center rounded-md px-3.5 py-1.5 transition-colors",n===e?"bg-white shadow-xs dark:bg-neutral-700 dark:text-neutral-100":"text-neutral-500 hover:bg-neutral-200/60 hover:text-black dark:text-neutral-400 dark:hover:bg-neutral-700/60"),children:[t.jsx(c,{className:"-ml-1 h-4 w-4"}),t.jsx("span",{className:"ml-1.5 text-sm",children:m})]},e))})}const A=[{title:"Appearance settings",href:"/settings/appearance"}];function tt(){return t.jsxs(x,{breadcrumbs:A,children:[t.jsx(d,{title:"Appearance settings"}),t.jsx(h,{children:t.jsxs("div",{className:"space-y-6",children:[t.jsx(u,{title:"Appearance settings",description:"Update your account's appearance settings"}),t.jsx(v,{})]})})]})}export{tt as default};

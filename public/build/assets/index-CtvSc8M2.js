@@ -1,0 +1,1 @@
+import{j as s}from"./app-C8NZe3sC.js";const r=({title:t,children:e})=>s.jsxs("div",{className:"border-t pt-6",children:[s.jsx("h3",{className:"mb-4 text-lg font-semibold",children:t}),e]});export{r as S};

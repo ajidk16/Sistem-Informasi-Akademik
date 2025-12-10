@@ -1,0 +1,1 @@
+import{c as e}from"./react-Cr6Pm60K.js";import"./app-C8NZe3sC.js";/* empty css            */const t=e(l=>({isOpen:!1,modalType:null,modalData:null,openModal:(a,o)=>l({isOpen:!0,modalType:a,modalData:o||null}),closeModal:()=>l({isOpen:!1,modalType:null,modalData:null})}));export{t as useModalStore};

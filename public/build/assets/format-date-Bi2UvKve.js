@@ -1,0 +1,1 @@
+function o(t){return t?(typeof t=="string"?new Date(t):t).toLocaleDateString("id-ID",{day:"numeric",month:"long",year:"numeric"}):""}function r(t){const n=new Date(t),a={weekday:"long"};return new Intl.DateTimeFormat("id-ID",a).format(n)}const i=t=>{const n=new Date(t),a=r(n),e=o(n);return`${a}, ${e}`};export{r as a,o as f,i as g};

@@ -1,0 +1,27 @@
+import{j as e,L as l}from"./app-C8NZe3sC.js";import{C as o,b as d,c as a,d as t,a as i}from"./card-B7efeOcY.js";import{B as n}from"./badge-oSqD62_a.js";/* empty css            */import"./index-CaXYokmd.js";import"./index-DokL-nIG.js";function j(){const c=[{title:"Static QR Code",description:"Simple static QR code for website URL",code:`<img
+    src="/api/qrcode?text=https://siakad.com&size=200"
+    alt="QR Code"
+    className="w-48 h-48"
+/>`,preview:"/api/qrcode?text=https://siakad.com&size=200"},{title:"QR Code with Logo",description:"QR code with embedded logo",code:`<img
+    src="/api/qrcode?text=https://siakad.com&size=256&with_logo=true"
+    alt="QR Code with Logo"
+    className="w-64 h-64"
+/>`,preview:"/api/qrcode?text=https://siakad.com&size=256&with_logo=true"},{title:"Contact vCard QR",description:"QR code containing contact information",code:`const vcard = "BEGIN:VCARD\\nVERSION:3.0\\nFN:John Doe\\nORG:SIAKAD\\nTEL:+62123456789\\nEMAIL:john@siakad.com\\nEND:VCARD";
+
+<img
+    src={\`/api/qrcode?text=\${encodeURIComponent(vcard)}&size=200\`}
+    alt="Contact QR Code"
+    className="w-48 h-48"
+/>`,preview:`/api/qrcode?text=${encodeURIComponent(`BEGIN:VCARD
+VERSION:3.0
+FN:John Doe
+ORG:SIAKAD
+TEL:+62123456789
+EMAIL:john@siakad.com
+END:VCARD`)}&size=200`},{title:"WiFi QR Code",description:"QR code for WiFi connection",code:`const wifiConfig = "WIFI:T:WPA;S:MyNetwork;P:MyPassword;;";
+
+<img
+    src={\`/api/qrcode?text=\${encodeURIComponent(wifiConfig)}&size=200\`}
+    alt="WiFi QR Code"
+    className="w-48 h-48"
+/>`,preview:`/api/qrcode?text=${encodeURIComponent("WIFI:T:WPA;S:MyNetwork;P:MyPassword;;")}&size=200`}];return e.jsxs(e.Fragment,{children:[e.jsx(l,{title:"QR Code Examples"}),e.jsxs("div",{className:"container mx-auto p-6 max-w-6xl",children:[e.jsxs("div",{className:"mb-6",children:[e.jsx("h1",{className:"text-3xl font-bold",children:"QR Code Implementation Examples"}),e.jsx("p",{className:"text-muted-foreground mt-2",children:"Examples of how to implement QR codes in your application"})]}),e.jsx("div",{className:"grid grid-cols-1 lg:grid-cols-2 gap-6",children:c.map((r,s)=>e.jsxs(o,{children:[e.jsxs(d,{children:[e.jsxs("div",{className:"flex items-center justify-between",children:[e.jsx(a,{className:"text-lg",children:r.title}),e.jsxs(n,{variant:"outline",children:["Example ",s+1]})]}),e.jsx(t,{children:r.description})]}),e.jsxs(i,{className:"space-y-4",children:[e.jsx("div",{className:"flex justify-center p-4 bg-gray-50 rounded-lg",children:e.jsx("img",{src:r.preview,alt:r.title,className:"w-32 h-32"})}),e.jsx("div",{className:"relative",children:e.jsx("pre",{className:"bg-gray-900 text-gray-100 p-4 rounded-lg text-sm overflow-x-auto",children:e.jsx("code",{children:r.code})})})]})]},s))}),e.jsxs(o,{className:"mt-8",children:[e.jsxs(d,{children:[e.jsx(a,{children:"API Parameters"}),e.jsx(t,{children:"Available parameters for the QR code generation endpoint"})]}),e.jsx(i,{children:e.jsx("div",{className:"overflow-x-auto",children:e.jsxs("table",{className:"w-full border-collapse border border-gray-300",children:[e.jsx("thead",{children:e.jsxs("tr",{className:"bg-gray-50",children:[e.jsx("th",{className:"border border-gray-300 px-4 py-2 text-left",children:"Parameter"}),e.jsx("th",{className:"border border-gray-300 px-4 py-2 text-left",children:"Type"}),e.jsx("th",{className:"border border-gray-300 px-4 py-2 text-left",children:"Default"}),e.jsx("th",{className:"border border-gray-300 px-4 py-2 text-left",children:"Description"})]})}),e.jsxs("tbody",{children:[e.jsxs("tr",{children:[e.jsx("td",{className:"border border-gray-300 px-4 py-2 font-mono",children:"text"}),e.jsx("td",{className:"border border-gray-300 px-4 py-2",children:"string"}),e.jsx("td",{className:"border border-gray-300 px-4 py-2",children:"-"}),e.jsx("td",{className:"border border-gray-300 px-4 py-2",children:"Content to encode in QR code"})]}),e.jsxs("tr",{children:[e.jsx("td",{className:"border border-gray-300 px-4 py-2 font-mono",children:"size"}),e.jsx("td",{className:"border border-gray-300 px-4 py-2",children:"integer"}),e.jsx("td",{className:"border border-gray-300 px-4 py-2",children:"256"}),e.jsx("td",{className:"border border-gray-300 px-4 py-2",children:"Size in pixels (128, 256, 512, 1024)"})]}),e.jsxs("tr",{children:[e.jsx("td",{className:"border border-gray-300 px-4 py-2 font-mono",children:"format"}),e.jsx("td",{className:"border border-gray-300 px-4 py-2",children:"string"}),e.jsx("td",{className:"border border-gray-300 px-4 py-2",children:"png"}),e.jsx("td",{className:"border border-gray-300 px-4 py-2",children:"Output format (png, svg, eps)"})]}),e.jsxs("tr",{children:[e.jsx("td",{className:"border border-gray-300 px-4 py-2 font-mono",children:"error_correction"}),e.jsx("td",{className:"border border-gray-300 px-4 py-2",children:"string"}),e.jsx("td",{className:"border border-gray-300 px-4 py-2",children:"M"}),e.jsx("td",{className:"border border-gray-300 px-4 py-2",children:"Error correction level (L, M, Q, H)"})]}),e.jsxs("tr",{children:[e.jsx("td",{className:"border border-gray-300 px-4 py-2 font-mono",children:"with_logo"}),e.jsx("td",{className:"border border-gray-300 px-4 py-2",children:"boolean"}),e.jsx("td",{className:"border border-gray-300 px-4 py-2",children:"false"}),e.jsx("td",{className:"border border-gray-300 px-4 py-2",children:"Include logo overlay"})]})]})]})})})]})]})]})}export{j as default};

@@ -1,0 +1,1 @@
+import{j as t}from"./app-C8NZe3sC.js";import{T as r}from"./index-CQb12-ex.js";/* empty css            */const e=[{name:"UTS",routes:["prodi.cetak-kartu.uts.index"]},{name:"UAS",routes:["prodi.cetak-kartu.uas.index"]}],o=()=>route().current()||"",c=()=>t.jsx(r,{active:o(),tabs:e});export{c as default,e as tabs};

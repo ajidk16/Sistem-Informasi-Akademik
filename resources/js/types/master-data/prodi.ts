@@ -1,0 +1,42 @@
+export interface Prodi {
+    id: number;
+    kode_prodi: string;
+    nama_prodi: string;
+    fakultas_id: number;
+    nama_inggris?: string;
+    jenjang: 'D1' | 'D2' | 'D3' | 'D4' | 'S1' | 'S2' | 'S3';
+    gelar?: string;
+    format_nim?: string;
+    format_ijazah?: string;
+    file_ijazah?: string;
+    format_sk?: string;
+    format_no_surat_jurusan?: string;
+    gunakan_nim_sementara: boolean;
+    dapat_pindah_ke_prodi: boolean;
+    nama_sesi: string;
+    cek_prasyarat: boolean;
+    total_sks_lulus: number;
+    default_sks: number;
+    default_jumlah_kehadiran: number;
+    kode_prodi_dikti?: string;
+    pajak_honor_dosen: number;
+    tidak_aktif: boolean;
+    nama_pejabat?: string;
+    nama_jabatan?: string;
+    normal_studi: number;
+    batas_studi: number;
+    jml_sesi_tahun: number;
+    no_sk_dikti?: string;
+    tanggal_sk_dikti?: string;
+    no_sk_ban?: string;
+    tanggal_sk_ban?: string;
+    akreditasi?: string;
+    status: 'aktif' | 'nonaktif';
+    created_at: string;
+    updated_at: string;
+    fakultas?: {
+        id: number;
+        kode_fakultas: string;
+        nama_fakultas: string;
+    };
+}

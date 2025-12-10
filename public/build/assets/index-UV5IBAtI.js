@@ -1,0 +1,1 @@
+import{j as a}from"./app-C8NZe3sC.js";import{B as g}from"./badge-oSqD62_a.js";const i=(e,r,t)=>a.jsx(g,{variant:e?"default":"destructive",className:`font-medium ${e?"bg-green-500 text-white hover:bg-green-600":"bg-gray-100 text-gray-700"}`,children:e?r:t});export{i as s};

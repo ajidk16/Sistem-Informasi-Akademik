@@ -1,0 +1,11 @@
+{
+    "mcpServers": {
+        "laravel-boost": {
+            "command": "/Users/syahrizaldev/Library/Application Support/Herd/bin/php83",
+            "args": [
+                "/Users/syahrizaldev/Documents/Development/Frelance/Syntax/siakad_laravel_v1/artisan",
+                "boost:mcp"
+            ]
+        }
+    }
+}

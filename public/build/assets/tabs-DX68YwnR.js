@@ -1,0 +1,1 @@
+import{j as t}from"./app-C8NZe3sC.js";import{T as e}from"./index-CQb12-ex.js";/* empty css            */const r=[{name:"UTS",routes:["prodi.penjadwalan.uts.index"]},{name:"UAS",routes:["prodi.penjadwalan.uas.index"]}],a=()=>route().current()||"",i=()=>t.jsx(e,{active:a(),tabs:r});export{i as default,r as tabs};
